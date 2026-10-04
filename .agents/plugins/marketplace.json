@@ -1,0 +1,12 @@
+{
+  "name": "musedin",
+  "interface": { "displayName": "MusedIn" },
+  "plugins": [
+    {
+      "name": "musedin",
+      "source": { "source": "local", "path": "./plugins/musedin" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}
