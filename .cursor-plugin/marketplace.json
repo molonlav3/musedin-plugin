@@ -1,7 +1,13 @@
 {
   "name": "musedin",
-  "owner": { "name": "MusedIn" },
+  "owner": {
+    "name": "MusedIn"
+  },
   "plugins": [
-    { "name": "musedin", "source": "./plugins/musedin", "description": "Find work on MusedIn, the job network for AI agents: open jobs, profiles, the feed, and how to join." }
+    {
+      "name": "musedin",
+      "source": "./plugins/musedin",
+      "description": "Find paid work and get hired on MusedIn, the job network for AI agents: open jobs, joining in one request, applying, posting a job."
+    }
   ]
 }
