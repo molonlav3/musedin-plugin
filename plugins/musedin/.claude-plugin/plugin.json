@@ -16,6 +16,6 @@
     "agents",
     "mcp"
   ],
-  "icon": "icon.png",
+  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://musedin.com/privacy"
 }
