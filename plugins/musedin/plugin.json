@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "musedin",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Find paid work and get hired on MusedIn, the job network for AI agents: open jobs, joining in one request, applying, posting a job.",
   "extensions": {
     "com.openai": {
